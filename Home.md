@@ -2,7 +2,8 @@
 
 This page provides the context to the ECUBE ELL Data Collection Tool.
 
-The ECUBE ELL is built with Moodle, the popular free and open source Learning Management System (LMS). However, While the Moodle installation itself is a standard one, the ELL installation process achieves the rather complex feat of installing all of the software dependencies first, including PHP, the Apache webserver and the MySQL database. The ELL installation package is therefore fully self-contained and is installed using a well-oiled installation script.
+The ECUBE ELL is built with Moodle, the popular free and open source Learning Management System (LMS). The installed Moodle software itself is a standard one with minor theme customizations, but the ELL installation process achieves the rather complex feat of installing all of the software dependencies first, including PHP, the Apache webserver and the MySQL database. The ELL is therefore a fully self-contained package and is installed using a neat script.
+
 The tool collects data from the language lab database and the language lab computer's filesystem. The objective is to be able to analyze 
 
 1. students' activities in the LMS and their performance (from the data recorded in the database), and 
@@ -10,4 +11,4 @@ The tool collects data from the language lab database and the language lab compu
 
 The Moodle installation is preloaded with student usernames using a standardized naming scheme the incorporates the class, section and individual student roll number values. The teacher role has a similarly standardized username, as does the 'hm' (headmaster / headmistress) role.
 
-The ELL is supported on KITE's own customized Ubuntu distribution KITE OS and on the standard Ubuntu 20.04 distribution. A docker based package is also available [here](https://docker.com) that can of course run anywhere.
+The ELL is supported on KITE's own customized Ubuntu distribution KITE OS and on the standard Ubuntu 20.04 distribution. The software download package is [here](https://kite.kerala.gov.in/llabdownload.html). A docker based package is also available for download (Direct [link](https://kite.kerala.gov.in/KITE/downloads/ecube_docker.tar.gz)). The docker package can of course run on any system that can run docker. 
